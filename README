@@ -1,0 +1,27 @@
+# Krylov Complexity as a Diagnostic for Topological Phase Transitions
+
+Code for my B.Tech thesis (NIT Calicut, 2026). Abstract accepted at CTD.QMAT26, Würzburg.
+
+## Idea
+Krylov complexity, computed from Lanczos coefficients b_n, detects the
+transition between trivial and topological phases. The method is
+validated on the Kitaev chain and the SSH model, where exact results
+(winding number, edge states, gap closing) are known.
+
+## Contents
+| File | What it does |
+|---|---|
+| `kitaev_realspace.py`, `kitaev_kspace.py` | Kitaev chain Hamiltonians |
+| `ssh.py` | SSH model |
+| `winding_number.py`, `edge_states.py`, `gap_closing_energy.py` | Benchmarks against known topological invariants |
+| `krylov_basis.py` | Lanczos algorithm, Krylov basis |
+| `complexity.py`, `complexity_vs_mu.py` | Krylov complexity across the phase transition |
+| `nnn_kitaev.py` | Extension with next-nearest-neighbour hopping |
+| `two_body_basis.py`, `variance.py` | Two-body extension and statistics |
+
+## Key result
+![Complexity vs mu](plots/<your-best-plot>.png)
+
+## Run
+pip install -r requirements.txt
+python complexity_vs_mu.py
